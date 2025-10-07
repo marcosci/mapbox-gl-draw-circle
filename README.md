@@ -1,6 +1,6 @@
-# mapbox-gl-draw-circle-mode
+# mapbox-draw-circle-mode
 
-[![npm version](https://badge.fury.io/js/mapbox-gl-draw-circle-mode.svg)](https://badge.fury.io/js/mapbox-gl-draw-circle-mode)
+[![npm version](https://badge.fury.io/js/mapbox-draw-circle-mode.svg)](https://badge.fury.io/js/mapbox-draw-circle-mode)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 A custom mode for Mapbox GL Draw that enables users to draw circles and see live updates of the circle's diameter.
@@ -15,12 +15,12 @@ npm install mapbox-gl-draw-circle-mode
 
 ## Usage
 
-To use `mapbox-gl-draw-circle-mode`, you need to integrate it with Mapbox GL Draw. Here's a basic example of how to set it up:
+To use `mapbox-draw-circle-mode`, you need to integrate it with Mapbox GL Draw. Here's a basic example of how to set it up:
 
 ```javascript
 import mapboxgl from "mapbox-gl";
 import MapboxDraw from "@mapbox/mapbox-gl-draw";
-import CircleMode, { drawStyles } from "mapbox-gl-draw-circle-mode";
+import CircleMode, { drawStyles } from "mapbox-draw-circle-mode";
 
 mapboxgl.accessToken = "YOUR_MAPBOX_ACCESS_TOKEN";
 const map = new mapboxgl.Map({
